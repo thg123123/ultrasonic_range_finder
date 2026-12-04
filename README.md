@@ -12,9 +12,3 @@ While this system functions as an ultrasonic range finder, the core engineering 
 ## 🏭 Manufacturing & Firmware Integration
 *   **SMD Assembly:** Generated full Pick-and-Place (PnP) files and executed complete surface-mount device (SMD) assembly and thermal reflow using a Neoden YY1 machine.
 *   **Embedded Control:** Developed embedded C firmware in Code Composer Studio (CCS) to handle ultrasonic distance calculations and drive a 16x2 I2C LCD display.
-
-## 🗂️ Repository Structure
-*(Note: Upload your files into these folders)*
-*   **`/Hardware`**: Fusion 360 electronic design files, schematics, and board layouts.
-*   **`/Fabrication`**: Gerber files, BOM, and Neoden YY1 Pick-and-Place (PnP) generation files.
-*   **`/Firmware`**: MSP430G2553 embedded C code and CCS project files.
